@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "judul": "Pemrograman JavaScript",
+    "penulis": "Ahmad Fauzi",
+    "stok": 5
+  },
+  {
+    "id": 2,
+    "judul": "Dasar Svelte",
+    "penulis": "Budi Santoso",
+    "stok": 0
+  },
+  {
+    "id": 3,
+    "judul": "Arsitektur Web Modern",
+    "penulis": "Citra Lestari",
+    "stok": 2
+  }
+]
